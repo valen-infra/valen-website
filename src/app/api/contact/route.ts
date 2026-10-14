@@ -4,9 +4,9 @@ import { sendContactEmail } from "@/lib/mail";
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { name, phone, serviceType, goal } = body;
+    const { name, email, phone, serviceType, goal } = body;
 
-    console.log("📨 Received contact form submission:", { name, phone, serviceType, goal });
+    console.log("📨 Received contact form submission:", { name, email, phone, serviceType, goal });
 
     if (!phone || typeof phone !== "string" || phone.trim().length < 3) {
       return NextResponse.json(
@@ -17,6 +17,7 @@ export async function POST(request: Request) {
 
     const info = await sendContactEmail({
       name: name?.trim() || "",
+      email: email?.trim() || "",
       phone: phone.trim(),
       serviceType: serviceType || "Website",
       goal: goal?.trim() || "",

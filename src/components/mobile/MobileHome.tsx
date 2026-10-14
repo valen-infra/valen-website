@@ -118,6 +118,7 @@ export default function MobileHome() {
   const [activeSection, setActiveSection] = useState("mobile-home");
   const [formData, setFormData] = useState({
     name: "",
+    email: "",
     phone: "",
     serviceType: "Website",
     goal: "",
@@ -205,6 +206,7 @@ export default function MobileHome() {
       setStatus("success");
       setFormData({
         name: "",
+        email: "",
         phone: "",
         serviceType: "Website",
         goal: "",
@@ -521,6 +523,13 @@ export default function MobileHome() {
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                   required
+                />
+                <input
+                  className="w-full bg-surface border border-white/10 rounded-lg p-4 text-on-surface focus:border-white focus:ring-1 focus:ring-white outline-none transition-all"
+                  placeholder="Email Address"
+                  type="email"
+                  value={formData.email}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 />
                 <input
                   className="w-full bg-surface border border-white/10 rounded-lg p-4 text-on-surface focus:border-white focus:ring-1 focus:ring-white outline-none transition-all"

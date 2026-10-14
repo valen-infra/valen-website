@@ -6,6 +6,7 @@ import { CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 export default function ContactSection() {
   const [formData, setFormData] = useState({
     name: "",
+    email: "",
     phone: "",
     serviceType: "Website",
     goal: "",
@@ -36,6 +37,7 @@ export default function ContactSection() {
       setStatus("success");
       setFormData({
         name: "",
+        email: "",
         phone: "",
         serviceType: "Website",
         goal: "",
@@ -137,6 +139,19 @@ export default function ContactSection() {
                     />
                   </div>
                   <div className="space-y-1.5">
+                    <label className="text-xs uppercase tracking-wider text-text-muted font-medium">Email Address</label>
+                    <input
+                      className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:border-white focus:ring-1 focus:ring-white outline-none transition-all"
+                      placeholder="alex@example.com"
+                      type="email"
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="space-y-1.5">
                     <label className="text-xs uppercase tracking-wider text-text-muted font-medium">Phone Number</label>
                     <input
                       className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:border-white focus:ring-1 focus:ring-white outline-none transition-all"
@@ -147,18 +162,17 @@ export default function ContactSection() {
                       required
                     />
                   </div>
-                </div>
-
-                <div className="space-y-1.5">
-                  <label className="text-xs uppercase tracking-wider text-text-muted font-medium">Project Type</label>
-                  <select
-                    className="w-full bg-[#111] border border-white/10 rounded-xl px-4 py-3 text-white focus:border-white focus:ring-1 focus:ring-white outline-none transition-all cursor-pointer"
-                    value={formData.serviceType}
-                    onChange={(e) => setFormData({ ...formData, serviceType: e.target.value })}
-                  >
-                    <option value="Website">Website</option>
-                    <option value="App">App</option>
-                  </select>
+                  <div className="space-y-1.5">
+                    <label className="text-xs uppercase tracking-wider text-text-muted font-medium">Project Type</label>
+                    <select
+                      className="w-full bg-[#111] border border-white/10 rounded-xl px-4 py-3 text-white focus:border-white focus:ring-1 focus:ring-white outline-none transition-all cursor-pointer"
+                      value={formData.serviceType}
+                      onChange={(e) => setFormData({ ...formData, serviceType: e.target.value })}
+                    >
+                      <option value="Website">Website</option>
+                      <option value="App">App</option>
+                    </select>
+                  </div>
                 </div>
 
                 <div className="space-y-1.5">
