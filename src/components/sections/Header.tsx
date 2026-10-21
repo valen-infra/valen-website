@@ -141,19 +141,19 @@ export default function Header() {
             <span>+91 9354325755</span>
           </a>
           <a
-            href="mailto:Ankitsinghrajput.mail@gmail.com"
+            href="mailto:contact@valeninfo.com"
             className="flex items-center gap-2 hover:text-white transition-colors"
             title="Email Valen Info"
           >
             <span className="material-symbols-outlined text-[16px] text-white">mail</span>
-            <span>Ankitsinghrajput.mail@gmail.com</span>
+            <span>contact@valeninfo.com</span>
           </a>
         </div>
         <div className="flex gap-4 items-center">
           <span className="text-label-sm text-text-muted">
             For Client Support:{" "}
-            <a href="mailto:Ankitsinghrajput.mail@gmail.com" className="text-on-surface hover:text-white underline-offset-2 hover:underline">
-              Ankitsinghrajput.mail@gmail.com
+            <a href="mailto:contact@valeninfo.com" className="text-on-surface hover:text-white underline-offset-2 hover:underline">
+              contact@valeninfo.com
             </a>
           </span>
           <div className="flex gap-3 ml-4 border-l border-white/10 pl-4 items-center">

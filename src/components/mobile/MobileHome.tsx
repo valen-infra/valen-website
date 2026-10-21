@@ -584,13 +584,13 @@ export default function MobileHome() {
                   <p className="font-headline-md text-[15px] text-white hover:underline">+91 9354325755</p>
                 </div>
               </a>
-              <a href="mailto:Ankitsinghrajput.mail@gmail.com" className="flex items-center gap-4 text-left">
+              <a href="mailto:contact@valeninfo.com" className="flex items-center gap-4 text-left">
                 <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white shrink-0">
                   <span className="material-symbols-outlined">mail</span>
                 </div>
                 <div>
                   <p className="text-label-sm text-text-muted">Client Inquiries</p>
-                  <p className="font-headline-md text-[15px] text-white hover:underline break-all">Ankitsinghrajput.mail@gmail.com</p>
+                  <p className="font-headline-md text-[15px] text-white hover:underline break-all">contact@valeninfo.com</p>
                 </div>
               </a>
             </div>

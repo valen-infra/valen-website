@@ -13,8 +13,8 @@ export default function Footer() {
           </p>
           <div className="space-y-2">
             <p className="text-label-sm text-text-muted uppercase">Ready To Scale?</p>
-            <a href="mailto:Ankitsinghrajput.mail@gmail.com" className="text-headline-md font-bold text-white hover:text-slate-300 transition-colors inline-block break-all">
-              Ankitsinghrajput.mail@gmail.com
+            <a href="mailto:contact@valeninfo.com" className="text-headline-md font-bold text-white hover:text-slate-300 transition-colors inline-block break-all">
+              contact@valeninfo.com
             </a>
           </div>
         </div>
@@ -95,8 +95,8 @@ export default function Footer() {
             <div>
               <p className="text-label-sm text-text-muted mb-1">Direct Inquiries</p>
               <p className="text-body-md text-on-surface">
-                <a href="mailto:Ankitsinghrajput.mail@gmail.com" className="hover:text-white transition-colors break-all">
-                  Ankitsinghrajput.mail@gmail.com
+                <a href="mailto:contact@valeninfo.com" className="hover:text-white transition-colors break-all">
+                  contact@valeninfo.com
                 </a>
               </p>
               <p className="text-body-md text-on-surface mt-1">

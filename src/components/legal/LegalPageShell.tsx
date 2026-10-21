@@ -238,10 +238,10 @@ export default function LegalPageShell({
                   <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5 space-y-1">
                     <p className="text-xs uppercase tracking-wider text-text-muted">Direct Email</p>
                     <a
-                      href="mailto:Ankitsinghrajput.mail@gmail.com"
+                      href="mailto:contact@valeninfo.com"
                       className="text-sm font-semibold text-white hover:underline break-all block"
                     >
-                      Ankitsinghrajput.mail@gmail.com
+                      contact@valeninfo.com
                     </a>
                   </div>
                   <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5 space-y-1">

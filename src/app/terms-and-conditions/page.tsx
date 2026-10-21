@@ -419,8 +419,8 @@ export default function TermsAndConditionsPage() {
             <p className="text-text-muted">High-Tech IT Solutions &amp; Digital Engineering</p>
             <p className="text-on-surface">
               <strong>Email:</strong>{" "}
-              <a href="mailto:Ankitsinghrajput.mail@gmail.com" className="text-white hover:underline">
-                Ankitsinghrajput.mail@gmail.com
+              <a href="mailto:contact@valeninfo.com" className="text-white hover:underline">
+                contact@valeninfo.com
               </a>
             </p>
             <p className="text-on-surface">
