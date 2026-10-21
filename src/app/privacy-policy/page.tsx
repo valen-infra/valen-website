@@ -329,7 +329,7 @@ export default function PrivacyPolicyPage() {
 
         <div className="space-y-4 text-on-surface/90 text-sm sm:text-base leading-relaxed pl-0 sm:pl-11">
           <p>
-            Valen Info operates with global delivery capabilities, utilizing engineering teams and cloud infrastructure situated across North America and worldwide. Consequently, your personal information may be transferred to, stored, or processed in jurisdictions other than your own.
+            Valen Info utilizes secure cloud infrastructure and distributed engineering environments. Consequently, your personal information may be transferred to, stored, or processed in jurisdictions other than your own.
           </p>
           <p className="text-text-muted">
             When cross-border data transfers occur, we implement reasonable safeguards, including standard contractual clauses and robust encryption standards, to ensure your information receives protection consistent with applicable data privacy laws.
@@ -395,8 +395,9 @@ export default function PrivacyPolicyPage() {
               </Link>
             </p>
             <p className="text-on-surface">
-              <strong>Operations:</strong> Global Delivery squads across North America &amp; Worldwide
+              <strong>Office Address:</strong> Workingdom, Hamilton House, 1-A, Radial Road No. 2, Connaught Place, New Delhi - 110001
             </p>
+
           </div>
         </div>
       </section>

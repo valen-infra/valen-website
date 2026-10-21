@@ -436,8 +436,9 @@ export default function TermsAndConditionsPage() {
               </Link>
             </p>
             <p className="text-on-surface">
-              <strong>Operations:</strong> Global Delivery squads across North America &amp; Worldwide
+              <strong>Office Address:</strong> Workingdom, Hamilton House, 1-A, Radial Road No. 2, Connaught Place, New Delhi - 110001
             </p>
+
           </div>
         </div>
       </section>

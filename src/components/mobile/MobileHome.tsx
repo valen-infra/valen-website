@@ -593,6 +593,17 @@ export default function MobileHome() {
                   <p className="font-headline-md text-[15px] text-white hover:underline break-all">contact@valeninfo.com</p>
                 </div>
               </a>
+              <div className="flex items-start gap-4 text-left">
+                <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white shrink-0 mt-0.5">
+                  <span className="material-symbols-outlined">location_on</span>
+                </div>
+                <div>
+                  <p className="text-label-sm text-text-muted">Office Location</p>
+                  <p className="font-headline-md text-[14px] text-white leading-snug">
+                    Workingdom, Hamilton House, 1-A, Radial Road No. 2, Connaught Place, New Delhi - 110001
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </section>

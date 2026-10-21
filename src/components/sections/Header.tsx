@@ -148,6 +148,10 @@ export default function Header() {
             <span className="material-symbols-outlined text-[16px] text-white">mail</span>
             <span>contact@valeninfo.com</span>
           </a>
+          <div className="flex items-center gap-2 hover:text-white transition-colors" title="Office: Workingdom, Hamilton House, Connaught Place, New Delhi">
+            <span className="material-symbols-outlined text-[16px] text-white">location_on</span>
+            <span>Connaught Place, New Delhi</span>
+          </div>
         </div>
         <div className="flex gap-4 items-center">
           <span className="text-label-sm text-text-muted">

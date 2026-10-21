@@ -253,6 +253,12 @@ export default function LegalPageShell({
                       +91 9354325755
                     </a>
                   </div>
+                  <div className="sm:col-span-2 p-4 rounded-xl bg-white/[0.03] border border-white/5 space-y-1">
+                    <p className="text-xs uppercase tracking-wider text-text-muted">Office Address</p>
+                    <p className="text-sm text-white leading-relaxed">
+                      Workingdom, Hamilton House, 1-A, Radial Road No. 2, Connaught Place, New Delhi - 110001
+                    </p>
+                  </div>
                 </div>
 
                 <div className="pt-2 flex flex-wrap gap-4 items-center justify-between text-xs text-text-muted">

@@ -87,11 +87,12 @@ export default function Footer() {
           <h4 className="text-label-md font-bold uppercase tracking-widest text-on-surface">Headquarters</h4>
           <div className="space-y-6">
             <div>
-              <p className="text-label-sm text-text-muted mb-1">Global Delivery</p>
-              <p className="text-body-md text-on-surface">
-                Engineering Squads Across North America &amp; Worldwide
+              <p className="text-label-sm text-text-muted mb-1">Office Location</p>
+              <p className="text-body-md text-on-surface leading-relaxed">
+                Workingdom, Hamilton House, 1-A, Radial Road No. 2, Connaught Place, New Delhi - 110001
               </p>
             </div>
+
             <div>
               <p className="text-label-sm text-text-muted mb-1">Direct Inquiries</p>
               <p className="text-body-md text-on-surface">
