@@ -9,15 +9,14 @@ export interface ContactFormData {
 }
 
 export async function sendContactEmail(data: ContactFormData) {
-  const user = process.env.SMTP_USER?.trim() || "ankitsinghrajputengr@gmail.com";
-  const pass = process.env.SMTP_PASS?.replace(/\s/g, "");
-  if (!user || !pass) throw new Error("Gmail SMTP credentials are missing.");
+  const apiKey = process.env.RESEND_API_KEY?.trim();
+  if (!apiKey) throw new Error("Resend SMTP credentials are missing.");
 
   const transporter = nodemailer.createTransport({
-    host: "smtp.gmail.com",
+    host: "smtp.resend.com",
     port: 465,
     secure: true,
-    auth: { user, pass },
+    auth: { user: "resend", pass: apiKey },
   });
   const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (char) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
@@ -46,7 +45,7 @@ export async function sendContactEmail(data: ContactFormData) {
   ].filter(Boolean).join("\n");
 
   return transporter.sendMail({
-    from: "\"Valen Info\" <" + user + ">", to, ...(cc ? { cc } : {}),
+    from: "Valen Info <leads@valeninfo.com>", to, ...(cc ? { cc } : {}),
     replyTo: data.email ? (data.name ? "\"" + data.name + "\" <" + data.email + ">" : data.email) : undefined,
     subject, text, html,
   });
