@@ -9,7 +9,7 @@ export interface ContactFormData {
 }
 
 export async function sendContactEmail(data: ContactFormData) {
-  const user = process.env.SMTP_USER?.trim();
+  const user = process.env.SMTP_USER?.trim() || "ankitsinghrajputengr@gmail.com";
   const pass = process.env.SMTP_PASS?.replace(/\s/g, "");
   if (!user || !pass) throw new Error("Gmail SMTP credentials are missing.");
 
@@ -29,7 +29,7 @@ export async function sendContactEmail(data: ContactFormData) {
     serviceType: escapeHtml(data.serviceType || "Website"),
     goal: escapeHtml(data.goal || "No additional details provided."),
   };
-  const to = process.env.TO_EMAIL || "Ankitsinghrajput.mail@gmail.com";
+  const to = "ankitsinghrajputengr@gmail.com";
   const cc = process.env.CC_EMAIL;
   const subject = "🚀 New Project Inquiry (" + (data.serviceType || "Website/App") + ") from " + (data.name || "Client");
   const html = "<div style=\"font-family:Arial,sans-serif;max-width:600px;margin:auto;color:#fff;background:#0b0c10;padding:24px\">" +
